@@ -34,3 +34,18 @@ n*=3
 n/=3
 n//=2
 print(n)
+
+DATA TYPES
+
+#type()-used to get the type of data
+a = 10
+b= 20
+#will get next answerin next line
+print(a)
+print(b)
+#will get printend side by side
+print(a,b)
+#using separator
+print( a, end="-")
+print(b, end="-")
+
