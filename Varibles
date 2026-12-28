@@ -1,0 +1,36 @@
+a = 5
+b = 10
+c = 51
+d = 52
+x = 53
+print(a,b,c)
+
+#multiple assignment
+x=a=b=4
+print(a,b,x)
+
+a,b,c,d,x= 1,2,3,4,5
+print(a,b,x)
+
+n= input("enter:")
+print(n)
+
+n= int(input("enter:"))
+m= int(input("enter:"))
+print(n+m)
+
+#DECLARING VARIBLE
+m_v=12
+myn=12
+MVN = 12
+
+#ARITHEMATIC ASSIGNMENT
+n= 10
+n+=1  #n= n+1
+print(n)
+n +=1
+n-=3
+n*=3
+n/=3
+n//=2
+print(n)
